@@ -1,0 +1,14 @@
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Editör dosyaları
+.vscode/
+.idea/
+
+# Geçici dosyalar
+*.tmp
+*.log
+
+# Yerel ayarlar
+.env
